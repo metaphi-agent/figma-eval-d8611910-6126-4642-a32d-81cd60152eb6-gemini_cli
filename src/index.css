@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'DM Sans', sans-serif;
+  
+  --color-primary: #4318FF;
+  --color-secondary-grey: #A3AED0;
+  --color-background: #F4F7FE;
+  --color-text-main: #2B3674;
+  --color-text-secondary: #A3AED0;
+  
+  --shadow-soft: 0px 18px 40px rgba(112, 144, 176, 0.12);
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--color-background);
+  color: var(--color-text-main);
+  -webkit-font-smoothing: antialiased;
+}
